@@ -243,12 +243,12 @@ export default function SignUpScreen() {
           }}
         />
         {formErrors.email && (
-          <Text className="text-brand-coral mb-4 text-sm">
+          <Text className="text-brand-coral mb-2 text-sm">
             {formErrors.email?.message}
           </Text>
         )}
         {errors.fields?.emailAddress && (
-          <Text className="text-brand-coral mb-4 text-sm">
+          <Text className="text-brand-coral mb-2 text-sm">
             {errors.fields.emailAddress.message}
           </Text>
         )}
@@ -272,12 +272,12 @@ export default function SignUpScreen() {
           }}
         />
         {formErrors.password && (
-          <Text className="text-brand-coral mb-4 text-sm">
+          <Text className="text-brand-coral mb-2 text-sm">
             {formErrors.password?.message}
           </Text>
         )}
         {errors.fields?.password && (
-          <Text className="text-brand-coral mb-4 text-sm">
+          <Text className="text-brand-coral mb-2 text-sm">
             {errors.fields.password.message}
           </Text>
         )}
