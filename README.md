@@ -48,3 +48,9 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+# How to use clerk authentication in supabase
+
+- Go to authentication -> Sign In/Providers -> Third Party Auth -> Add Provider -> Clerk
+- Go to clerk -> Configure tab -> Developers -> Api key -> View clerk api key -> Copy Frontend Api Url
+- Copy Frontend Api Url -> Add in supabase -> Add provider -> Select clerk -> Paste url in Add new Clerk connection modal
