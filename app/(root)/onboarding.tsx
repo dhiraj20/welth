@@ -70,7 +70,6 @@ export default function OnboardingScreen() {
         .eq("user_id", user!.id)
         .eq("is_default", true)
         .single();
-    console.log(accountFetchError);
 
     if (accountFetchError || !defaultAccount) {
       setError("[accountFetchError] Something wen't wrong. Please try again");
